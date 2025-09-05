@@ -1,0 +1,96 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+@font-face {
+  font-family: minfont;
+  src: url(./fonts/hindvadodara-regular-webfont.woff) format("woff"),
+    url(./fonts/hindvadodara-regular-webfont.woff2) format("woff2");
+}
+
+/*************** text *************/
+h1 {
+  font-family: "Arapey", sans-serif serif;
+  font-style: normal;
+  font-size: 3rem;
+  font-weight: 700; /* Gør teksten fed */
+  line-height: 1.2; /* Lidt ekstra afstand mellem linjer */
+  margin-bottom: 15px; /* Giver luft under overskriften */
+  padding: 8px 25px; /* Giver luft inde i boksen rundt om teksten */
+  display: inline-block; /* Gør at baggrund og skygge kun følger teksten */
+
+  background: #cbd4d680; /* Lys gennemsigtig baggrund */
+  color: #1e3d59; /* Gør teksten mørk blå */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25); /* Giver en skygge under boksen */
+  border-radius: 8px; /* Runde hjørner på boksen */
+}
+h2 {
+  font-family: "Fira Sans", sans-serif;
+  font-style: normal;
+  font-size: 22px; /* Størrelse lidt mindre end h1 */
+  font-weight: 600; /* Semi-fed skrift */
+  margin: 30px 0 1px; /* Luft over og under */
+  padding: 6px 15px; /* Luft indeni boksen */
+  display: inline-block; /* Boks følger kun teksten */
+
+  background: rgba(30, 61, 89, 0.1); /* Lys gennemsigtig blå baggrund */
+  color: #1e3d59; /* Teksten bliver mørk blå */
+  border-radius: 6px; /* Lidt bløde hjørner */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.182); /* Blød skygge */
+}
+h1,
+h2 {
+  display: block; /* Tvinger overskrifterne til at stå under hinanden */
+}
+p {
+  font-size: 1.2rem;
+  margin-block: 0.8rem;
+  font-family: minfont;
+  color: #1e3d59; /* Teksten bliver mørk blå */
+  margin-top: 1%; /* fjerner ekstra afstand over p */
+}
+
+h3 {
+  margin-top: 5%;
+  color: #1e3d59;
+}
+dl {
+  color: #1e3d59;
+  font-family: minfont;
+}
+dd {
+  margin-bottom: 1rem;
+  font-family: minfont;
+}
+
+/************** andet *************/
+main {
+  padding: 5%;
+}
+
+body {
+  background-color: #d3eeff; /* Lys grå baggrund */
+}
+
+footer {
+  font-family: "Fira Sans", sans-serif;
+  font-size: 10px; /* Størrelse lidt mindre end h1 */
+  font-weight: 600; /* Semi-fed skrift */
+  margin: 20px 0 20px; /* Luft over og under */
+  padding: 6px 15px; /* Luft indeni boksen */
+  display: inline-block; /* Boks følger kun teksten */
+  margin-left: 20px;
+
+  background: rgba(30, 61, 89, 0.1); /* Lys gennemsigtig blå baggrund */
+  color: #1e3d59; /* Teksten bliver mørk blå */
+  border-radius: 6px; /* Lidt bløde hjørner */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); /* Blød skygge */
+}
